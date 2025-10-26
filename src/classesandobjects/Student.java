@@ -7,5 +7,4 @@ public class Student {
     public String grade;
     public String email;
 
-
 }
